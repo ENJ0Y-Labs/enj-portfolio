@@ -19,6 +19,23 @@
     "publicNotes": "Showcase screenshots must hide sensitive farm, customer, and financial records."
   },
   {
+    "id": "dash",
+    "title": "Dash",
+    "status": "In development · Windows prototype",
+    "summary": "A lightweight desktop companion built around a sleepy animated cat character, using a transparent, frameless, always-on-top Electron window.",
+    "problem": "Explores a small desktop character that can remain visible while people work.",
+    "contribution": "Product direction, requirements, and Windows prototype development.",
+    "stack": [
+      "Electron",
+      "JavaScript",
+      "Windows"
+    ],
+    "liveUrl": "",
+    "repositoryUrl": "https://github.com/ENJ0Y-Labs/dash",
+    "image": "",
+    "publicNotes": "The initial prototype has been manually tested for launch, background transparency, screen position, and clean closing. Further interactions and character behaviours remain in development."
+  },
+  {
     "id": "enj0y-shop",
     "title": "ENJ0Y Shop",
     "status": "In development",
