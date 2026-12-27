@@ -22,5 +22,13 @@
     "url": "https://github.com/ENJ0Y-Labs",
     "enabled": true,
     "group": "professional"
+  },
+  {
+    "id": "tiktok",
+    "platform": "tiktok",
+    "label": "TikTok · @enj0y_official",
+    "url": "https://www.tiktok.com/@enj0y_official",
+    "enabled": true,
+    "group": "social"
   }
 ]
